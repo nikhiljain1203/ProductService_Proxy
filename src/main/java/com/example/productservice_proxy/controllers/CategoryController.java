@@ -19,6 +19,6 @@ public class CategoryController {
         if(categoryId < 1) {
             throw new Exception("Invalid category id");
         }
-        return "Get products in category";
+        return "Get products in category.";
     }
 }
